@@ -17,7 +17,7 @@
   <b>Did TypeToTeX save you a wait?</b> Give it a ⭐ at the top of this page. It's free, takes a second, and helps other LaTeX writers find it.
 </p>
 
-# TypeToTeX for Browser
+# TypeToTeX for Browser 
 
 **Write LaTeX in a browser tab and see the PDF beside it.** TeX runs inside the browser (TeX Live compiled to WebAssembly), so there is nothing else to install, nothing is uploaded, and it works offline.
 
