@@ -1,38 +1,44 @@
-![See your PDF as you type. In an online LaTeX project, a sentence is typed and the PDF beside it follows. While a bold command is half typed the PDF waits; when it is finished, the bold words appear. A click on the arrow between the panes marks the same line in the PDF](docs/web-extension-red.svg)
-
 <p align="center">
-  <a href="https://github.com/hridoy100/TypeToTex-Web-Extension/releases/latest/download/TypeToTeX-Extension.zip"><img src="docs/download/extension.svg" alt="Download TypeToTeX for Browser (extension)" width="420"></a>
+  <img src="docs/web-extension-red.svg" width="900" alt="TypeToTeX updates the PDF beside the LaTeX source as you type. The preview waits for an unfinished command, then shows the bold text.">
 </p>
 
-<p align="center"><sub>Free for non-commercial use · No account · Works offline · <a href="#install">Install steps</a> · <a href="https://github.com/hridoy100/TypeToTex-Web-Extension/releases/latest">Release notes</a></sub></p>
+<h3><a href="https://github.com/hridoy100/TypeToTex-Web-Extension/releases/latest">Download TypeToTeX for Browser &nbsp;<img src="docs/download/version.svg" align="middle" alt="Latest release"></a></h3>
 
 <p align="center">
-  <a href="https://github.com/hridoy100/TypeToTex-Web-Extension/releases/latest"><img src="https://img.shields.io/github/v/release/hridoy100/TypeToTex-Web-Extension?style=for-the-badge&color=6D28D9&label=Release" alt="Latest release"></a>
+  <a href="https://github.com/hridoy100/TypeToTex-Web-Extension/releases/latest/download/TypeToTeX-Extension.zip"><img src="docs/download/extension.svg" width="420" alt="Download the standalone TypeToTeX extension ZIP for Chrome, Edge and Brave"></a>
+</p>
+
+<p align="center"><a href="#install"><b>Install guide</b></a> · <a href="#see-it-in-action"><b>Watch the demos</b></a> · <a href="#in-online-latex-editors-compile-in-your-browser"><b>Online projects</b></a> · <a href="https://github.com/hridoy100/TypeToTeX"><b>Desktop app</b></a></p>
+
+<p align="center"><sub>Free for non-commercial use · TeX included · Works offline · <a href="https://github.com/hridoy100/TypeToTex-Web-Extension/releases/latest">Release notes</a></sub></p>
+
+<p align="center">
   <a href="https://github.com/hridoy100/TypeToTex-Web-Extension/releases"><img src="https://img.shields.io/github/downloads/hridoy100/TypeToTex-Web-Extension/total?style=for-the-badge&color=047857&label=Downloads" alt="Total downloads"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial-0369A1?style=for-the-badge" alt="PolyForm Noncommercial license"></a>
+  <a href="https://github.com/hridoy100/TypeToTex-Web-Extension/stargazers"><img src="https://img.shields.io/github/stars/hridoy100/TypeToTex-Web-Extension?style=for-the-badge&color=3A3A48&label=Stars" alt="GitHub stars"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/hridoy100/TypeToTex-Web-Extension"><img src="https://img.shields.io/github/stars/hridoy100/TypeToTex-Web-Extension?style=for-the-badge&logo=github&color=CA8A04&label=Star%20on%20GitHub" alt="Star TypeToTeX on GitHub"></a><br>
-  <b>Did TypeToTeX save you a wait?</b> Give it a ⭐ at the top of this page. It's free, takes a second, and helps other LaTeX writers find it.
+  Help other LaTeX users find the extension. &nbsp;
+  <a href="https://github.com/hridoy100/TypeToTex-Web-Extension#top"><img src="docs/star.svg" width="168" align="middle" alt="Star the TypeToTeX browser extension on GitHub" title="Select Star at the top of the public repository"></a>
 </p>
 
-# TypeToTeX for Browser 
+# TypeToTeX for Browser
 
-**Write LaTeX in a browser tab and see the PDF beside it.** TeX runs inside the browser (TeX Live compiled to WebAssembly), so there is nothing else to install, nothing is uploaded, and it works offline.
+**Write LaTeX in a browser tab and see the PDF beside it.** The extension includes its own TeX engine, so you can open a local folder and compile offline without installing a desktop app or a separate TeX distribution.
 
-This is the browser-extension edition of [TypeToTeX](https://github.com/hridoy100/TypeToTeX): the same editor, with the desktop app's backend rebuilt for the browser.
+For online projects, select **TypeToTeX** next to **Recompile** to build the PDF in your browser while you keep editing with collaborators.
 
 ## Live preview: see your PDF as you type
 
-Open a folder in TypeToTeX's own editor, or your project in a supported online LaTeX editor with the **TypeToTeX** button next to **Recompile**, and keep typing. The PDF follows, with nothing more to press.
+Edit a `.tex` file to see your changes in the PDF before you save.
 
 - **Fast.** In our tests, new words showed up in a short paper 0.2 to 0.8 seconds after the last key. Long papers and XeLaTeX take longer.
 - **Calm about errors.** A half-typed `\textbf{` doesn't break anything: the PDF leaves out the unfinished change and still shows your other edits. An error is listed only once you stop typing.
 - **Always in the right place.** The PDF moves to where you're typing, and the two arrows between the panes jump from code to PDF and back.
 - **Up to date.** New citations and section headings appear without a full compile.
 - **Your files stay yours to save.** In TypeToTeX's own editor the PDF shows what you typed before it's saved. Nothing is written until you save or compile.
-- **Easy to turn off.** Untick **Live** at the top.
+- **Preview controls.** Click **Live** to pause or resume the preview.
 - **On your own computer.** There's no compile time limit, and your text isn't uploaded to be compiled.
 
 [More about online projects](#in-online-latex-editors-compile-in-your-browser)
@@ -47,20 +53,30 @@ Both videos start muted, so turn the sound on. They were made before live previe
 
 https://github.com/user-attachments/assets/f54238db-3734-4941-95aa-d7199a1f903d
 
-
-
 **Ask the chart** (2 min 19 s, with captions). A blind researcher checks a co-author's claim about a chart before their paper goes out. Then: figure descriptions, autocomplete, AI Fix, tables from pictures, and tidier writing.
 
 <!-- https://github.com/user-attachments/assets/a4347747-8be5-4370-81bf-1353e1db237f -->
 
-
 https://github.com/user-attachments/assets/e7aec984-bcb1-41a4-8169-f6234abab1bd
-
-
 
 <sub>The app is real; the AI's answers in this second video are examples, and real ones can be wrong. The people are examples too, and their voices are computer-made.</sub>
 
 ## What it does
+
+### Editor toolbar in v1.5.0
+
+Choose **Layout → Compact view** for a single row of tabs and controls. Files, Outline and Chat open over the document. You can swap the editor and PDF in either view, and the editor remembers both choices.
+
+| Action | Windows and Linux | macOS |
+| --- | --- | --- |
+| Toggle compact view | Ctrl+Alt+5 | ⌘⌥5 |
+| Swap editor and PDF | Ctrl+Alt+0 | ⌘⌥0 |
+| Editor only, side by side, stacked, or PDF only | Ctrl+Alt+1–4 | ⌘⌥1–4 |
+| Compile | Ctrl+Enter | ⌘↩ |
+
+The green **LIVE** dot pulses while preview is on. Amber means the preview is waiting for you to finish typing. Click **Stop** to cancel a build. A successful compile briefly shows **Done**. Click the error count to see problems, even in PDF-only view, or the zoom percentage to reset to 100%.
+
+### Writing and compiling
 
 - **Source and PDF side by side.** The PDF [follows your typing](#live-preview-see-your-pdf-as-you-type). Ctrl+Enter, or saving, does a full compile, with pdfLaTeX or XeLaTeX.
 - **Your folders, your files.** Open any folder on your computer as a project. Build files go into a hidden `.typetotex` folder inside it.
@@ -78,7 +94,7 @@ https://github.com/user-attachments/assets/e7aec984-bcb1-41a4-8169-f6234abab1bd
 
 Projects in a supported online LaTeX editor get a **TypeToTeX** button next to **Recompile**. Click it, and TypeToTeX compiles the project on your own computer and shows the PDF in place of the editor's. **There is no compile time limit**, so it can finish large projects that time out online. You keep editing online, with your collaborators, as usual.
 
-- **[Live preview](#live-preview-see-your-pdf-as-you-type)** follows your typing in `.tex` files. After changing a `.bib` file or a package, press ⌘S. Untick **Live** in the panel to turn it off.
+- **[Live preview](#live-preview-see-your-pdf-as-you-type)** follows your typing in `.tex` files. After changing a `.bib` file or a package, press ⌘S. Click **Live** in the panel to turn it off.
 - Press ⌘S (Ctrl+S on Windows and Linux) for a full compile while TypeToTeX's PDF is shown.
 - The two arrows between the panes jump from the cursor to its place in the PDF, and back. Double-click the PDF to jump to the source, and click an error to go to its line.
 - The project is fetched with your own sign-in and compiled on your computer. Nothing is sent anywhere else.
@@ -103,11 +119,11 @@ While its PDF is shown, the TypeToTeX button is blue. There's help with the text
 ## Install
 
 > [!NOTE]
-> There's **no app or TeX to install**: TeX comes with the extension. You load the extension from a folder, which needs your browser's **Developer mode**.
+> The extension includes TeX. To install it from a folder, turn on **Developer mode** on your browser’s extensions page.
 
 <p align="center"><img src="docs/extension-install.png" alt="Four steps: unzip TypeToTeX-Extension.zip; at chrome://extensions turn on Developer mode; click Load unpacked and pick the unzipped folder; click the TypeToTeX toolbar button. If the button isn't there, click the puzzle piece in the toolbar, then the pin next to TypeToTeX" width="900"></p>
 
-1. Download [TypeToTeX-Extension.zip](https://github.com/hridoy100/TypeToTex-Web-Extension/releases/latest/download/TypeToTeX-Extension.zip) and unzip it. Keep the folder where it is: the browser runs the extension from there. Every version is listed under [Releases](https://github.com/hridoy100/TypeToTex-Web-Extension/releases).
+1. Download [TypeToTeX-Extension.zip](https://github.com/hridoy100/TypeToTex-Web-Extension/releases/latest/download/TypeToTeX-Extension.zip) and unzip it. Keep that folder in place so the browser can load the extension. Every version is listed under [Releases](https://github.com/hridoy100/TypeToTex-Web-Extension/releases).
 2. Open your browser's extensions page (`chrome://extensions`, `edge://extensions` or `brave://extensions`) and turn on **Developer mode**.
 3. Click **Load unpacked** and pick the unzipped folder (the one with `manifest.json`).
 4. Click the TypeToTeX button in the toolbar. If you don't see it in Chrome, click the puzzle piece, then the pin next to TypeToTeX.
