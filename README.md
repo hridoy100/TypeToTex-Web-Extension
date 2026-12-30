@@ -44,11 +44,19 @@ Both videos start muted, so turn the sound on. They were made before live previe
 **Compile timed out? Finish it on your own computer** (1 min 5 s). When an online LaTeX editor stops before the PDF is ready, click **Compile with TypeToTeX**: your computer compiles the project, without the time limit, and the PDF opens beside the source. [How it works](#in-online-latex-editors-compile-in-your-browser)
 
 <!-- https://github.com/user-attachments/assets/c5433503-3f43-4215-b500-3b6fa59b5695 -->
-https://github.com/user-attachments/assets/1e1ec8a8-c2e5-478c-bfc8-8e118fc85f76
+
+https://github.com/user-attachments/assets/f54238db-3734-4941-95aa-d7199a1f903d
+
+
 
 **Ask the chart** (2 min 19 s, with captions). A blind researcher checks a co-author's claim about a chart before their paper goes out. Then: figure descriptions, autocomplete, AI Fix, tables from pictures, and tidier writing.
 
-https://github.com/user-attachments/assets/a4347747-8be5-4370-81bf-1353e1db237f
+<!-- https://github.com/user-attachments/assets/a4347747-8be5-4370-81bf-1353e1db237f -->
+
+
+https://github.com/user-attachments/assets/e7aec984-bcb1-41a4-8169-f6234abab1bd
+
+
 
 <sub>The app is real; the AI's answers in this second video are examples, and real ones can be wrong. The people are examples too, and their voices are computer-made.</sub>
 
