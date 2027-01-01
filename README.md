@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="docs/web-extension-red.svg" width="900" alt="TypeToTeX updates the PDF beside the LaTeX source as you type. The preview waits for an unfinished command, then shows the bold text.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
+    <img src="docs/hero-light.svg" width="900" alt="TypeToTeX for Browser in six scenes: the PDF follows while you type, a button builds an online project on your own computer, AI Fix corrects an error, the AI answers a question about a chart, a picture of a table becomes LaTeX, and page bars go to any page">
+  </picture>
 </p>
 
 <p align="center">
