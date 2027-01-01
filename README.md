@@ -2,6 +2,11 @@
   <img src="docs/web-extension-red.svg" width="900" alt="TypeToTeX updates the PDF beside the LaTeX source as you type. The preview waits for an unfinished command, then shows the bold text.">
 </p>
 
+<p align="center">
+  Help other LaTeX users find the extension. &nbsp;
+  <a href="https://github.com/hridoy100/TypeToTex-Web-Extension#top"><img src="docs/star.svg" width="168" align="middle" alt="Star the TypeToTeX browser extension on GitHub" title="Select Star at the top of the public repository"></a>
+</p>
+
 <h3><a href="https://github.com/hridoy100/TypeToTex-Web-Extension/releases/latest">Download TypeToTeX for Browser &nbsp;<img src="docs/download/version.svg" align="middle" alt="Latest release"></a></h3>
 
 <p align="center">
@@ -16,11 +21,6 @@
   <a href="https://github.com/hridoy100/TypeToTex-Web-Extension/releases"><img src="https://img.shields.io/github/downloads/hridoy100/TypeToTex-Web-Extension/total?style=for-the-badge&color=047857&label=Downloads" alt="Total downloads"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-PolyForm%20Noncommercial-0369A1?style=for-the-badge" alt="PolyForm Noncommercial license"></a>
   <a href="https://github.com/hridoy100/TypeToTex-Web-Extension/stargazers"><img src="https://img.shields.io/github/stars/hridoy100/TypeToTex-Web-Extension?style=for-the-badge&color=3A3A48&label=Stars" alt="GitHub stars"></a>
-</p>
-
-<p align="center">
-  Help other LaTeX users find the extension. &nbsp;
-  <a href="https://github.com/hridoy100/TypeToTex-Web-Extension#top"><img src="docs/star.svg" width="168" align="middle" alt="Star the TypeToTeX browser extension on GitHub" title="Select Star at the top of the public repository"></a>
 </p>
 
 # TypeToTeX for Browser
